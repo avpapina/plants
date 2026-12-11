@@ -215,18 +215,6 @@ plants/
 
 ## 11. Сдаваемая версия
 
-**Тег сдаваемой версии:** `mad-2026-submission`
+**Репозиторий:** https://github.com/avpapina/plants
 
-```bash
-git status
-git add -A
-git commit -m "docs: prepare MAD 2026 submission"
-git tag -a mad-2026-submission -m "MAD 2026 submission"
-```
-
-тег в GitHub:
-
-```bash
-git push origin HEAD
-git push origin mad-2026-submission
-```
+**Тег сдаваемой версии:** `plants-v1.4-submission`
